@@ -1,0 +1,467 @@
+/* Start General Rules */
+:root {
+    --primary-color: #F54900;
+    --heading-color: #101828;
+    --text-color: #4A5565;
+    --bg-main-color: #FFF9EC;
+    --bg-green-color: #DBFCE7;
+    --bg-blue-color: #DBEAFE;
+    --heading-warnning: #9F0712;
+    --text-warnning: #FB2C36;
+    --pure-white: #fff;
+    --bg-warnning: #FEF2F2;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+    margin-bottom: 0 !important;
+}
+
+/* End General Rules */
+
+/* Start Navbar */
+
+.navbar {
+    background-color: var(--pure-white) !important;
+    padding-block: 20px;
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+}
+.logo-text h1 {
+    color: var(--heading-color);
+}
+.logo-text p {
+    font-size: 14px;
+    color: var(--text-color);
+}
+.logo span {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: var(--pure-white);
+    background-image: linear-gradient(to top, #FE4229, #FF5B00);
+}
+.navbar-right .icons {
+    gap: 20px;
+}
+.navbar-right .icons span,
+.navbar-right .icons .image-profile {
+    column-gap: 10px;
+    font-size: 18px;
+    color: var(--text-color);
+    transition: color 0.3s;
+    cursor: pointer;
+}
+.navbar-right .icons span:hover,
+.navbar-right .icons .image-profile p:hover {
+    color: var(--primary-color);
+}
+.navbar-right .icons p {
+    display: none;
+}
+.navbar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--primary-color);
+}
+
+/* End Navbar */
+
+/* Start Meal Content */
+
+#meals {
+    background-color: var(--bg-main-color);
+    padding-block: 60px;
+}
+.meals-content {
+    background-color: var(--pure-white);
+    border-radius: 25px;
+    overflow: hidden !important;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    height: 720px;
+}
+.meal-informations {
+    height: 100%;
+    overflow: auto;
+    padding: 30px;
+}
+.meal-heading {
+    margin-bottom: 20px;
+    gap: 20px;
+}
+.meal-level {
+    font-size: 12px;
+    font-weight: 600;
+}
+.meal-level span {
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+.meal-level span:first-child {
+    background-color: var(--bg-green-color);
+    color: #2D9B5A;
+}
+.meal-level span:last-child {
+    background-color: var(--bg-blue-color);
+    color: #1447E6;
+}
+.meal-name h2 {
+    font-size: 36px;
+    font-weight: 700 !important;
+    color: var(--heading-color);
+    margin-block: 8px !important;
+}
+.meal-name p {
+    color: var(--text-color);
+    font-size: 18px;
+}
+.meal-right {
+    display: flex;
+    gap: 8px;
+    font-size: 18px;
+}
+.meal-right span {
+    cursor: pointer;
+    background-color: #FFE9CD;
+    border-radius: 10px;
+    color: var(--primary-color);
+    width: 50px;
+    height: 50px;
+    transition: background-color 0.3s;
+}
+.meal-right span:hover {
+    background-color: #FFD6A7;
+}
+.meal-warnning {
+    gap: 20px;
+    background-color: var(--bg-warnning);
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 5px solid var(--text-warnning);
+}
+.meal-warnning span {
+    font-size: 20px;
+    color: var(--text-warnning);
+}
+.text-warnning h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--heading-warnning);
+    margin-bottom: 5px !important;
+}
+.text-warnning p {
+    font-size: 14px;
+    color: var(--text-warnning);
+}
+.navs-ul {
+    padding-bottom: 15px !important;
+    border-bottom: 1px solid #E5E7EB;
+}
+.nav-link {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: var(--text-color) !important;
+    border-radius: 0 !important;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s, color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px !important;
+}
+.nav-link:hover {
+    border-bottom: 3px solid var(--primary-color);
+    color: var(--primary-color) !important;
+}
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    border-bottom: 3px solid var(--primary-color);
+    background-color: transparent;
+    color: var(--primary-color) !important;
+}
+.ingredients-content {
+    background-color: var(--bg-main-color);
+    padding: 20px;
+    border-radius: 15px;
+}
+.ingredients-content ul li:not(:last-child) {
+    margin-bottom: 10px;
+}
+.ingredients-content ul li span {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: var(--pure-white);
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #FF6900;
+}
+.ingredients-content ul li p,
+.instructions-content ul li p {
+    color: var(--text-color);
+}
+.instructions-content,
+.nutrition-content,
+.tips-content,
+.ingredients-content {
+    margin-top: 30px;
+}
+.instructions-content ul li:not(:last-child) {
+    margin-bottom: 25px;
+}
+.instructions-content ul li span {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    color: var(--pure-white);
+    font-size: 18px;
+    font-weight: 700;
+    flex-shrink: 0;
+    background-color: #FF6900;
+}
+.nutrition-content .nutrition-calories {
+    background-color: #F9FAFB;
+    padding: 15px;
+    border-radius: 12px;
+}
+.nutrition-calories .nutrition-calories-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nutrition-calories .nutrition-calories-left span {
+    width: 45px;
+    height: 45px;
+    border-radius: 15px;
+}
+.row .col-md-6:first-child .nutrition-calories .nutrition-calories-left span {
+    background-color: #FFEDD4;
+    color: #F54900;
+}
+.row .col-md-6:nth-child(2) .nutrition-calories .nutrition-calories-left span {
+    background-color: #DBEAFE;
+    color: #155DFC;
+}
+.row .col-md-6:nth-child(3) .nutrition-calories .nutrition-calories-left span {
+    background-color: #FEF9C2;
+    color: #D08700;
+}
+.row .col-md-6:nth-child(4) .nutrition-calories .nutrition-calories-left span {
+    background-color: #FFE2E2;
+    color: #E7000B;
+}
+.row .col-md-6:nth-child(5) .nutrition-calories .nutrition-calories-left span {
+    background-color: #DBFCE7;
+    color: #00A63E;
+}
+.row .col-md-6:nth-child(6) .nutrition-calories .nutrition-calories-left span {
+    background-color: #FCE7F3;
+    color: #E60076;
+}
+.nutrition-calories .nutrition-calories-left p {
+    font-weight: 600;
+    color: var(--text-color);
+}
+.nutrition-calories .nutrition-calories-right p {
+    color: var(--heading-color);
+    font-size: 18px;
+    font-weight: 700;
+}
+.tips-content .tips-text {
+    background-color: #FFFBEB;
+    gap: 10px;
+    padding: 20px;
+    border-left: 4px solid #FFB900;
+    border-radius: 10px;
+}
+.tips-content .tips-text:not(:last-child) {
+    margin-bottom: 20px;
+}
+.tips-content .tips-text span {
+    color: #E17100;
+    font-size: 20px;
+}
+.button-click {
+    border-top: 1px solid #E5E7EB;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+.my-btn {
+    border: none;
+    padding: 12px 20px;
+    background-color: transparent;
+    background-image: linear-gradient(to right, #FF5B00, #FE4229);
+    color: var(--pure-white);
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.16);
+    transition: transform 0.3s;
+}
+.my-btn:hover {
+    transform: scale(1.04);
+}
+.content-height {
+    padding-inline: 10px;
+    height: 350px;
+    overflow-y: auto;
+}
+.content-height::-webkit-scrollbar,
+.meal-informations::-webkit-scrollbar {
+    width: 6px;
+}
+.content-height::-webkit-scrollbar-thumb,
+.meal-informations::-webkit-scrollbar-thumb {
+    background-color: #f38d8d;
+    border-radius: 6px;
+}
+
+/* End Meal Content */
+
+/* Start Meal Image */
+
+.image-meal {
+    position: relative;
+    height: 100%;
+}
+.rating {
+    position: absolute;
+    top: 20px;
+    background-color: var(--pure-white);
+    left: 30px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.rating span:first-child {
+    color: #FDC700;
+}
+.rating span:nth-child(2) {
+    color: var(--heading-color);
+    font-weight: 700;
+    margin-inline: 5px;
+}
+.rating span:nth-child(3) {
+    color: var(--text-color);
+}
+.infos-meal {
+    position: absolute;
+    bottom: 20px;
+    right: 50px;
+    left: 50px;
+    background-color: var(--pure-white);
+    padding: 20px;
+    border-radius: 20px;
+    gap: 20px;
+}
+.infos-meal .info-meal span {
+    font-size: 25px;
+}
+.infos-meal .info-meal p:nth-child(2) {
+    color: var(--text-color);
+    font-size: 14px;
+}
+.infos-meal .info-meal p:nth-child(3) {
+    color: var(--heading-color);
+    font-weight: 700;
+}
+.infos-meal .info-meal:first-child span {
+    color: #FF6900;
+}
+.infos-meal .info-meal:nth-child(2) span {
+    color: #FB2C36;
+}
+.infos-meal .info-meal:nth-child(3) span {
+    color: #2B7FFF;
+}
+
+
+@media screen and (max-width: 1200px) {
+    .meal-name h2 {
+        font-size: 28px;
+    }
+    .meal-name p {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+
+    .logo-text h1 {
+        font-size: 20px !important;
+    }
+    .navbar-right .icons {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        margin-top: 20px;
+        border-top: 1px solid #E5E7EB;
+        padding-top: 20px;
+    }
+    .navbar-right .icons p {
+        display: block;
+    }
+    .navbar-toggler {
+        background-color: transparent;
+        border: none;
+        border-radius: 0px;
+    }
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+    .meals-content {
+        height: auto !important;
+    }
+    .meal-informations {
+        overflow: visible;
+    }
+    .image-meal {
+        height: 450px;
+    }
+    .infos-meal {
+        right: 20px;
+        left: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .instructions-content ul li p,
+    .meal-name p,
+    .meal-right,
+    .text-warnning h3,
+    .infos-meal .info-meal p:nth-child(3) {
+        font-size: 14px;
+    }
+    .meal-name p {
+        font-size: 14px;
+    }
+    .meal-name h2 {
+        font-size: 22px;
+    }
+    .meal-warnning {
+        padding: 18px 12px;
+    }
+    .text-warnning p {
+        font-size: 12px;
+    }
+    .meal-informations {
+        padding: 30px 15px;
+    }
+    .meal-right span {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    #meals .container {
+        padding-inline: 30px;
+    }
+    .navbar .container {
+        padding-inline: 20px !important;
+    }
+    .meal-right {
+        flex-direction: column !important;
+    }
+}
